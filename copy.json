@@ -1,0 +1,70 @@
+{
+  "brand": "TaxPath",
+  "tagline": "Cross-border creator payouts, withholding tax clarified instantly",
+  "hero_headline": "The US withholds 30%, treaties may cap it at 5%—you're literally giving away money",
+  "hero_sub": "Enter your platform and country, instantly see which form to file, what numbers to enter, how low you can go—tax savings made clear",
+  "pains": [
+    "W-8BEN or W-8ECI? Each platform wants different forms—one wrong choice costs you thousands",
+    "Unaware of bilateral treaties: you pay 30%, but creators from treaty countries could pay just 10%",
+    "Tax advisors charge per question, AI gets answers wrong, so you're left guessing with forms"
+  ],
+  "features": [
+    {
+      "title": "Auto-detect platform requirements",
+      "desc": "Gumroad, Patreon, Substack—we identify which form you actually need"
+    },
+    {
+      "title": "Global treaty rate library",
+      "desc": "Access bilateral tax treaty rates—see your real withholding floor"
+    },
+    {
+      "title": "Plain-English form guide",
+      "desc": "Which form, what goes where, what tax ID you need—solved in 15 minutes"
+    },
+    {
+      "title": "Expert referrals",
+      "desc": "Complex cases? We connect you with ITIN/EIN pros and cross-border tax specialists"
+    }
+  ],
+  "how": [
+    {
+      "step": "Pick your platform and country",
+      "desc": "Quick dropdown selection—KDP, Twitch, Patreon, and more"
+    },
+    {
+      "step": "Check your treaty rate and form",
+      "desc": "Instantly see your withholding floor and which IRS form applies"
+    },
+    {
+      "step": "Fill step by step, we guide you",
+      "desc": "Start with basic info—get an ITIN later if needed, clear guidance every step"
+    }
+  ],
+  "proof": "Beta recruiting now—early creator feedback shapes which platforms and countries we prioritize next",
+  "cta": "Join beta",
+  "cta_sub": "Free to use, no signup required, share feedback and get exclusive tax guides",
+  "faq": [
+    {
+      "q": "I'm not in the US—do I still get hit with 30%?",
+      "a": "Yes, US platforms withhold 30% globally. But countries with tax treaties often only withhold 5–15%. We find your actual rate."
+    },
+    {
+      "q": "Should I get an ITIN or use my home country tax number?",
+      "a": "Depends on your platform and country. Some accept home tax numbers, others need ITIN. We show you the lowest-cost path."
+    },
+    {
+      "q": "How often does your treaty database update?",
+      "a": "Real-time, as IRS agreements and platform rules change. Beta members get alerts and early access to newly added countries and platforms."
+    }
+  ],
+  "seo_pages": [
+    "How KDP authors reduce US royalty withholding—from 30% to 10% for China-based creators",
+    "How to fill W-8BEN for Patreon and Gumroad—withholding rates by platform explained",
+    "US tax treaty rates for domestic creators—complete list of treaty countries",
+    "US tax forms for Twitch and YouTube creators—should you file for ITIN or EIN",
+    "Cross-border seller withholding refunds—how Amazon and eBay sellers reduce US tax",
+    "Filing US income as a non-resident—W-8BEN vs W-8ECI, which form to use"
+  ],
+  "disclaimer": "This is a cross-border tax information tool, not legal or tax advice. Consult a licensed tax professional or financial advisor for your specific situation. You are solely responsible for all tax decisions.",
+  "lang": "en"
+}
